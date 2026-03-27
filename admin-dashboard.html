@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Church Hub</title>
+    <link rel="stylesheet" href="admin-styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="admin-dashboard-container">
+        <header class="admin-dashboard-header">
+            <div class="logo-wrap">
+                <div class="logo-mark"><i class="fas fa-church"></i></div>
+                <div>
+                    <div class="logo">Church Hub Admin</div>
+                    <p class="header-meta">Publishing and moderation center</p>
+                </div>
+            </div>
+            <button class="logout-btn"><i class="fas fa-arrow-right-from-bracket"></i> Logout</button>
+        </header>
+
+        <main class="admin-dashboard-box">
+            <div class="overview-row">
+                <div>
+                    <h2 class="admin-title">Dashboard Overview</h2>
+                    <p class="admin-subtitle">Post new announcements and review pending user submissions.</p>
+                </div>
+                <div class="quick-chip"><i class="fas fa-bolt"></i> Live Moderation</div>
+            </div>
+
+            <div class="admin-section">
+                <h3><i class="fas fa-pen"></i> Post New Announcement</h3>
+                <form id="admin-form">
+                    <div class="form-group">
+                        <label for="post-title">Title</label>
+                        <input type="text" id="post-title" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="post-category">Category</label>
+                        <select id="post-category" required>
+                            <option value="">--Select Category--</option>
+                            <option value="youth">Youth</option>
+                            <option value="service">Service</option>
+                            <option value="general">General</option>
+                            <option value="event">Event</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="post-content">Content</label>
+                        <textarea id="post-content" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary admin-login-btn">
+                        <i class="fas fa-paper-plane"></i> Post Announcement
+                    </button>
+                </form>
+            </div>
+
+            <div class="admin-section">
+                <h3><i class="fas fa-inbox"></i> Pending User Submissions</h3>
+                <div id="pending-submissions-list" class="pending-submissions-list">
+                    <p class="no-pending-submissions">Checking for new submissions...</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+</html>

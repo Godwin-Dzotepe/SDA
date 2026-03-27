@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SDA Church Connection Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Modern font pairing -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="preloader-content">
+            <div class="preloader-logo-container">
+                <img src="images/SDA.jpg" alt="SDA Logo" class="preloader-logo">
+            </div>
+            <div class="preloader-text">Welcome to VVU UNIVERSITY CHURCH</div>
+            <div class="preloader-spinner"></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="main-header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <a href="#">
+                        <img src="images/SDA.jpg" alt="VVU UNIVERSITY CHURCH Logo" class="header-logo-img">
+                        <span class="logo-text">VVU UNIVERSITY CHURCH</span>
+                    </a>
+                </div>
+                <ul class="nav-links" id="mobile-nav-group">
+                    <li><a href="#announcements"><i class="fas fa-bullhorn"></i> Announcements</a></li>
+                    <li><a href="#thanksgiving"><i class="fas fa-heart"></i> Testimonies</a></li>
+                    <li><a href="#connect"><i class="fas fa-hands-helping"></i> Connect</a></li>
+                </ul>
+                <div class="header-actions">
+                    <span class="live-indicator pulsing"></span>
+                    <span class="live-text">Live Stream</span>
+                    <button id="enable-notifications-btn" class="btn btn-secondary">
+                        <i class="fas fa-bell"></i> Notify Me
+                    </button>
+                </div>
+                <a href="admin-login.html" id="admin-link" class="btn btn-ghost admin-toggle-btn">
+                    <i class="fas fa-user-shield"></i> Admin
+                </a>
+                <button
+                    type="button"
+                    class="mobile-menu-toggle"
+                    id="mobile-menu-toggle"
+                    aria-label="Toggle navigation menu"
+                    aria-expanded="false"
+                    aria-controls="mobile-nav-group"
+                >
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-background">
+                <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=1920&h=1080&fit=crop" alt="Church Background" class="hero-bg-img">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-icon">&#10013;</span>
+                    Welcome to Our Family
+                </div>
+                <h1 class="hero-title">Where Faith <span class="highlight">Grows</span></h1>
+                <p class="hero-subtitle">Connecting hearts, sharing faith, building community.</p>
+                <div class="hero-buttons">
+                    <a href="#announcements" class="btn btn-primary btn-large">
+                        <i class="fas fa-calendar-alt"></i> View Events
+                    </a>
+                    <a href="#connect" class="btn btn-outline btn-large">
+                        <i class="fas fa-praying-hands"></i> Join Us
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">1000+</span>
+                        <span class="stat-label">Members</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">Ministries</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">24/7</span>
+                        <span class="stat-label">Online</span>
+                    </div>
+                </div>
+            </div>
+            <p class="current-date"></p>
+            <div class="scroll-indicator">
+                <span>Scroll Down</span>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </section>
+
+        <!-- Announcements Section -->
+        <section id="announcements" class="announcements-section">
+            <div class="section-header">
+                <span class="section-subtitle">Stay Informed</span>
+                <h2 class="section-title">Latest Announcements</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="container">
+                <div id="announcement-feed" class="announcement-feed">
+                    <p id="no-approved-announcements-msg" class="no-announcements-message" style="display: none;">
+                        <i class="fas fa-info-circle"></i> No approved announcements yet.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Thanksgiving/Testimony Section
+        <section id="thanksgiving" class="thanksgiving-section">
+            <div class="section-header">
+                <span class="section-subtitle">Share Your Journey</span>
+                <h2 class="section-title">Testimony Wall</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="container">
+                <div class="testimony-wall-container">
+                    <div class="testimony-card">
+                        <div class="testimony-avatar">
+                            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sarah K.">
+                        </div>
+                        <p>"This community has been a blessing. I found support and friendship here that changed my life forever."</p>
+                        <div class="testimony-author">
+                            <strong>Sarah K.</strong>
+                            <span>Member since 2020</span>
+                        </div>
+                        <button class="micro-interaction-btn heart-icon"><i class="fas fa-heart"></i></button>
+                    </div>
+                    <div class="testimony-card">
+                        <div class="testimony-avatar">
+                            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="John P.">
+                        </div>
+                        <p>"The sermons have been so inspiring. I feel closer to my faith than ever before. God is truly working here."</p>
+                        <div class="testimony-author">
+                            <strong>John P.</strong>
+                            <span>Member since 2019</span>
+                        </div>
+                        <button class="micro-interaction-btn heart-icon"><i class="fas fa-heart"></i></button>
+                    </div>
+                    <div class="testimony-card">
+                        <div class="testimony-avatar">
+                            <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Emily R.">
+                        </div>
+                        <p>"Volunteering here has taught me so much about compassion. Highly recommend everyone to join this family!"</p>
+                        <div class="testimony-author">
+                            <strong>Emily R.</strong>
+                            <span>Ministry Leader</span>
+                        </div>
+                        <button class="micro-interaction-btn heart-icon"><i class="fas fa-heart"></i></button>
+                    </div>
+                    <div class="testimony-card">
+                        <div class="testimony-avatar">
+                            <img src="https://randomuser.me/api/portraits/men/52.jpg" alt="Michael T.">
+                        </div>
+                        <p>"The youth programs have transformed my children. They now have a solid foundation in faith."</p>
+                        <div class="testimony-author">
+                            <strong>Michael T.</strong>
+                            <span>Parent</span>
+                        </div>
+                        <button class="micro-interaction-btn heart-icon"><i class="fas fa-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+
+        <!-- Connect Section -->
+        <section id="connect" class="connect-section">
+            <div class="container">
+                <div class="connect-content">
+                    <div class="section-header section-header-light">
+                        <span class="section-subtitle">Get Involved</span>
+                        <h2 class="section-title">Connect With Us</h2>
+                        <div class="section-divider"></div>
+                    </div>
+                    <div class="connect-grid">
+                        <div class="connect-card">
+                            <div class="connect-icon">
+                                <i class="fas fa-church"></i>
+                            </div>
+                            <h3>Visit Us</h3>
+                            <p>Join us for worship every Sunday at 9:00 AM</p>
+                        </div>
+                        <div class="connect-card">
+                            <div class="connect-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <h3>Join Groups</h3>
+                            <p>Connect with fellow believers in small groups</p>
+                        </div>
+                        <div class="connect-card">
+                            <div class="connect-icon">
+                                <i class="fas fa-hands-helping"></i>
+                            </div>
+                            <h3>Volunteer</h3>
+                            <p>Use your talents to serve the community</p>
+                        </div>
+                        <div class="connect-card">
+                            <div class="connect-icon">
+                                <i class="fas fa-prayer"></i>
+                            </div>
+                            <h3>Prayer Request</h3>
+                            <p>Submit a prayer request and we'll pray for you</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="images/SDA.jpg" alt="SDA Logo">
+                    <span>VVU UNI CHURCH</span>
+                </div>
+                <div class="footer-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+                <p class="footer-copyright">&copy; 2026 VVU UNIVERSITY CHURCH. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- User Submission Form -->
+    <div id="user-submission-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div class="modal-header">
+                <h2><i class="fas fa-pen-fancy"></i> Share Your Story</h2>
+                <p>Submit your testimony or announcement for review</p>
+            </div>
+            <form id="user-submission-form">
+                <div class="form-group">
+                    <label for="submission-title"><i class="fas fa-heading"></i> Title:</label>
+                    <input type="text" id="submission-title" required placeholder="Enter a title...">
+                </div>
+                <div class="form-group">
+                    <label for="submission-category"><i class="fas fa-tags"></i> Category:</label>
+                    <select id="submission-category" required>
+                        <option value="">--Select Category--</option>
+                        <option value="youth">Youth</option>
+                        <option value="service">Service</option>
+                        <option value="general">General</option>
+                        <option value="event">Event</option>
+                        <option value="testimony">Testimony</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="submission-content"><i class="fas fa-align-left"></i> Content:</label>
+                    <textarea id="submission-content" rows="5" required placeholder="Share your story..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">
+                    <i class="fas fa-paper-plane"></i> Submit for Review
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
